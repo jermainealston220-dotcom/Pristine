@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Contact — Pristine Nest</title>
+  <meta name="description" content="Get in touch with Pristine Nest for quotes, support, or scheduling questions."/>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#247373"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="Pristine Nest Cleaning Company logo" width="44" height="44" />
+        <span class="brand-text">PRISTINE NEST</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span>
+        ☰
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a class="" href="index.html">Home</a>
+        <a class="" href="about.html">About Us</a>
+        <a class="" href="cleaning-call.html">Cleaning Call</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap thin">
+        <h1>Contact Us</h1>
+        <p>Questions about services, availability, or pricing? Send a message—We’ll reply ASAP.</p>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <div class="wrap split-form">
+        <form action="https://formspree.io/f/your-endpoint" method="POST" novalidate>
+          <label>Your Name
+            <input type="text" name="name" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" required>
+          </label>
+          <label>Phone
+            <input type="tel" name="phone">
+          </label>
+          <label>Message
+            <textarea name="message" rows="6" required></textarea>
+          </label>
+          <input type="hidden" name="form_name" value="Contact"/>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+
+        <aside class="aside-card">
+          <h3>Other ways to reach us</h3>
+          <p>Email: <a href="mailto:hello@pristinenest.com">hello@pristinenest.com</a><br>
+             Phone: <a href="tel:+15551234567">(555) 123-4567</a></p>
+          <p>We typically respond within a few hours during business hours.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> Pristine Nest. All rights reserved.</p>
+      <p class="sub">Proudly serving our community with eco-friendly cleaning.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Cleaning Call — Book an On-Site Assessment | Pristine Nest</title>
+  <meta name="description" content="Schedule a Cleaning Call to assess your space and receive a tailored quote. New clients get 50% off your first cleaning."/>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#247373"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="Pristine Nest Cleaning Company logo" width="44" height="44" />
+        <span class="brand-text">PRISTINE NEST</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span>
+        ☰
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a class="" href="index.html">Home</a>
+        <a class="" href="about.html">About Us</a>
+        <a class="active" href="cleaning-call.html">Cleaning Call</a>
+        <a class="" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap thin">
+        <h1>Schedule a Cleaning Call</h1>
+        <p>Pick a preferred date and time. We’ll visit, walk through the space, and provide a custom plan and quote.</p>
+        <p class="offer-inline"><strong>Offer:</strong> 50% off your first cleaning for new clients.</p>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <div class="wrap split-form">
+        <form id="booking-form" action="https://formspree.io/f/your-endpoint" method="POST" novalidate>
+          <div class="grid-2">
+            <label>First Name
+              <input type="text" name="first_name" required>
+            </label>
+            <label>Last Name
+              <input type="text" name="last_name" required>
+            </label>
+          </div>
+          <div class="grid-2">
+            <label>Email
+              <input type="email" name="email" required>
+            </label>
+            <label>Phone
+              <input type="tel" name="phone" required>
+            </label>
+          </div>
+          <label>Address
+            <input type="text" name="address" placeholder="Street, City, State" required>
+          </label>
+          <div class="grid-2">
+            <label>Preferred Date
+              <input type="date" name="preferred_date" required>
+            </label>
+            <label>Preferred Time
+              <input type="time" name="preferred_time" required>
+            </label>
+          </div>
+          <label>Notes
+            <textarea name="notes" rows="5" placeholder="Pets? Parking details? Areas of focus?"></textarea>
+          </label>
+          <input type="hidden" name="form_name" value="Cleaning Call"/>
+          <button class="btn btn-primary" type="submit">Request Cleaning Call</button>
+          <p class="form-note">We’ll confirm by email or text within one business day.</p>
+        </form>
+
+        <aside class="aside-card">
+          <h3>Need help?</h3>
+          <p>Email: <a href="mailto:hello@pristinenest.com">hello@pristinenest.com</a><br>
+             Phone: <a href="tel:+15551234567">(555) 123-4567</a></p>
+          <p>Business Hours: Mon–Sat, 8am–6pm</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> Pristine Nest. All rights reserved.</p>
+      <p class="sub">Proudly serving our community with eco-friendly cleaning.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
